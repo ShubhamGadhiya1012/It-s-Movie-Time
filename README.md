@@ -1,7 +1,3 @@
-Here's a sample README file for your "Movie Time" project:
-
----
-
 # It's Movie Time
 
 ## Overview
@@ -27,7 +23,7 @@ Here's a sample README file for your "Movie Time" project:
 1. **Clone the Repository**: 
 
    ```bash
-   git clone https://github.com/your-username/movie-time.git
+   git clone https://github.com/ShubhamGadhiya1012/It-s-Movie-Time.git
    ```
 
 2. **Navigate to Project Directory**: 
@@ -80,8 +76,4 @@ If you would like to contribute to this project, please fork the repository and 
 
 ## Contact
 
-For any questions or inquiries, please reach out to [gadhiyashubham10@gmail.com](mailto:your-email@example.com).
-
----
-
-Feel free to adjust any details to better fit your project specifics!
+For any questions or inquiries, please reach out to [gadhiyashubham10@gmail.com](mailto:gadhiyashubham10@gmail.com).
